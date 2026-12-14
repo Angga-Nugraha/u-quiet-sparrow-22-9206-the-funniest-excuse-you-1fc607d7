@@ -47,3 +47,9 @@ Char count: 86
 
 ## Blocked step
 Security-flag notice on kit-init exec result: git operations inside the workspace (add/commit/push, repo About via gh is separate) are blocked pending explicit approval to proceed despite the execution-risk check. Deadline: 2026-12-14T23:10:00.000Z. Do not reuse approvals. Files are written locally; commit/push not done by this builder.
+
+## Finisher update (2026-12-14)
+- Genuine in-session revision by finisher: strengthened gate assertions in main.py (no leading/trailing whitespace, no double spaces); entry text unchanged, still 86 chars.
+- Re-verified: MAKEFUN_OUTPUT_DIR normal run + python3 -S -P -s run, cmp identical (CMP_OK).
+- Entry commit sha: ea11d57d29b746909459ebddf0d2d634f982ea84
+- Push: see finisher report / git log HEAD (this HANDOFF update is a follow-up commit).
